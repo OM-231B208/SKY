@@ -1,2 +1,10 @@
 # MOON IS IN THE SKY.
 
+# THE SKY IS BLUE.
+
+# BLUE IS A COLOR
+
+
+
+# 
+
